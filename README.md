@@ -8,7 +8,7 @@ This dashboard gives a single-page view into the health of the business — trac
 
 **Preview:**
 
-![Dashboard preview](./screenshot.png)
+![Dashboard preview](./Screenshot.png)
 
 ## Key Metrics (KPI Cards)
 
